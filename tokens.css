@@ -1,0 +1,93 @@
+/* ==========================================================================
+   킬러 스도쿠 — Design Tokens
+   상아색 종이 + 자두색 강조 + 점선 케이지
+   밝게: :root 값 / 어둡게: 아래 [data-theme="dark"] 가 같은 변수를 다시 정한다
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Palette ------------------------------------------------------------- */
+  --paper:         #FBF8F4;   /* 바탕, 칸 */
+  --paper-warm:    #F1EBE4;   /* 한 단계 어두운 바탕(화면 배경, 보조 버튼) */
+  --paper-dark:    #E2D8CF;
+  --hairline:      #D3C6BB;   /* 칸 사이 선 */
+
+  --accent:        #8C2F63;   /* 주 버튼, 내가 넣은 숫자, 고른 케이지 점선 */
+
+  --mark:          #3B2433;   /* 칸 강조 덮개, 켜진 모드 버튼 */
+  --mark-light:    #C98AAE;
+
+  --coin:          #E3A93B;
+
+  --danger:        #C2361B;   /* 겹친 숫자, 안 맞는 합, 확인으로 찾은 틀린 칸, 오류 문구 */
+
+  --ink:           #241A20;
+  --ink-soft:      #4E3E47;
+  --ink-mute:      #6E5E67;
+
+  --cage:          #86667A;   /* 케이지 점선 */
+  --cage-ink:      #4E3E47;   /* 케이지 합 글자 */
+
+  --grid:          #3B2433;   /* 판 테두리, 굵은 묶음 선 */
+  --scrim:         var(--ink);
+  --on-scrim:      var(--paper);
+
+  /* Type ---------------------------------------------------------------- */
+  --font-display: "IBM Plex Sans KR", "Pretendard", sans-serif;
+  --font-body:    "IBM Plex Sans KR", "Pretendard", sans-serif;
+  --font-num:     "IBM Plex Sans KR", "Pretendard", sans-serif;
+  --font-mono:    "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Radius -------------------------------------------------------------- */
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-full: 999px;
+
+  /* 게임 허브 목록(hub.js) — 이 게임 색을 가리키는 --hub-* 변수, 새 색은 두지 않는다 */
+  --hub-backdrop:    color-mix(in srgb, var(--scrim) 40%, transparent);
+  --hub-surface:     var(--paper);
+  --hub-surface-alt: var(--paper-warm);
+  --hub-text:        var(--ink);
+  --hub-text-mute:   var(--ink-mute);
+  --hub-line:        var(--hairline);
+  --hub-accent:      var(--accent);
+  --hub-accent-text: var(--paper);
+  --hub-button-bg:   var(--paper-warm);
+  --hub-button-text: var(--ink);
+  --hub-radius:      var(--r-md);
+  --hub-font:        var(--font-body);
+}
+
+/* 어둡게 — 짙은 가지색 밤 바탕, 밝은 분홍 강조 */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --paper:         #1F181D;
+  --paper-warm:    #161115;
+  --paper-dark:    #34282F;
+  --hairline:      #46363F;
+
+  --accent:        #F2A0CA;
+
+  --mark:          #EBC2D8;
+  --mark-light:    #8E4E73;
+
+  --coin:          #E3A93B;
+
+  --danger:        #FF8C6E;
+
+  --ink:           #F4EAEF;
+  --ink-soft:      #CFBEC8;
+  --ink-mute:      #A3909C;
+
+  --cage:          #9C8193;
+  --cage-ink:      #DCCAD4;
+
+  --grid:          #B39AAA;
+  --scrim:         #070507;
+  --on-scrim:      var(--ink);
+
+  --hub-backdrop:    color-mix(in srgb, var(--scrim) 60%, transparent);
+}

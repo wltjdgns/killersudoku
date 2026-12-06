@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>킬러 스도쿠 - 친구와 겨루는 중간 광고 없는 킬러 스도쿠</title>
+    <meta name="description" content="중간 광고 없이 즐기는 킬러 스도쿠. 점선 케이지의 합을 맞춰 혼자 풀거나 친구와 같은 판으로 실시간 대결해 보세요.">
+    <link rel="canonical" href="https://jikeho.com/killersudoku/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jikeho.com/killersudoku/">
+    <meta property="og:title" content="킬러 스도쿠 - 친구와 겨루는 중간 광고 없는 킬러 스도쿠">
+    <meta property="og:description" content="중간 광고 없이 즐기는 킬러 스도쿠. 혼자 풀거나 친구와 같은 판으로 실시간 대결해 보세요.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>(function(){var t="dark";try{t=localStorage.getItem("theme")||"dark";}catch(e){}document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");})();</script>
+    <link rel="stylesheet" href="tokens.css?v=1">
+    <style>
+        html, body, #root { margin: 0; height: 100%; height: 100dvh; }
+    </style>
+</head>
+<body>
+    <div style="display:none;">
+        <h1>킬러 스도쿠 - 친구와 겨루는 중간 광고 없는 무료 온라인 킬러 스도쿠</h1>
+        <p>중간 광고 없이 즐기는 킬러 스도쿠예요. 혼자 차분히 풀어도 되고, 친구와 같은 판을 동시에 풀며 겨뤄도 돼요.</p>
+        <h2>주요 기능</h2>
+        <ul>
+            <li><strong>혼자:</strong> 4x4, 6x6, 8x8, 9x9 네 가지 크기와 아주 쉬움부터 아주 어려움까지 다섯 단계 난이도를 골라 풀고, 조합마다 기록을 남겨요.</li>
+            <li><strong>같이:</strong> 방을 만들어 친구와 같은 판을 동시에 풀고 누가 먼저 끝내는지 겨뤄요. 방 안에서 채팅도 돼요.</li>
+            <li><strong>기록:</strong> 크기·난이도별 최고 기록과 평균, 푼 판 그림 모음을 볼 수 있어요.</li>
+            <li><strong>중간 광고 없음:</strong> 푸는 도중에 광고가 끼어들지 않아요.</li>
+        </ul>
+        <h2>킬러 스도쿠 하는 법</h2>
+        <p>보통 스도쿠처럼 가로줄, 세로줄, 굵은 선 묶음마다 숫자를 한 번씩 써요. 판 위의 점선 칸 묶음(케이지)마다 왼쪽 위에 합이 적혀 있고, 케이지 안 숫자를 더하면 그 합이 되어야 해요. 케이지 안에서도 같은 숫자는 한 번만 써요. 고른 칸의 케이지에 들어갈 수 있는 숫자 조합을 숫자판 위에 보여 줘요.</p>
+    </div>
+    <div id="root"></div>
+    <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+    <script src="ads.js?v=2"></script>
+    <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" crossorigin></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-database-compat.js"></script>
+    <script src="firebase.js?v=1"></script>
+    <script src="core/coin-rules.js?v=1"></script>
+    <script src="coins.js?v=1"></script>
+    <script src="hub.js?v=1" data-default-y="0.3"></script>
+    <script src="multiplayer.js?v=1"></script>
+    <script src="core/killer.js?v=1"></script>
+    <script src="core/game-state.js?v=1"></script>
+    <script src="core/records.js?v=1"></script>
+    <script src="core/room-rules.js?v=1"></script>
+    <script type="text/babel" src="components/use-breakpoint.jsx?v=1"></script>
+    <script type="text/babel" src="components/killer-board.jsx?v=1"></script>
+    <script type="text/babel" src="components/screens-game.jsx?v=1"></script>
+    <script type="text/babel" src="components/screens-main.jsx?v=1"></script>
+    <script type="text/babel" src="components/screens-result.jsx?v=1"></script>
+    <script type="text/babel" src="components/screens-lobby.jsx?v=1"></script>
+    <script type="text/babel" src="app.jsx?v=1"></script>
+</body>
+</html>
