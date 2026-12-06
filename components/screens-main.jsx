@@ -165,8 +165,8 @@ function MainScreen({ user, offline = false, onSolo, onMulti, onRecords, onLogin
       </div>
       <MS_HowTo />
       {offline && <p style={{ ...MS_note, color: 'var(--danger)' }}>서버에 연결이 안 돼서 지금은 혼자만 할 수 있어요.</p>}
-      <PrimaryButton onClick={onSolo}>혼자</PrimaryButton>
-      <PrimaryButton variant="secondary" onClick={multi} disabled={offline}>같이</PrimaryButton>
+      <PrimaryButton onClick={onSolo}>싱글플레이</PrimaryButton>
+      <PrimaryButton variant="secondary" onClick={multi} disabled={offline}>멀티플레이</PrimaryButton>
       <PrimaryButton variant="secondary" onClick={onRecords} disabled={offline}>기록</PrimaryButton>
 
       <div style={{ marginTop: 16, display: 'flex', flexDirection: 'column', gap: 12 }}>
@@ -247,7 +247,7 @@ function StartScreen({ pick, onStart, onBack }) {
   const [level, setLevel] = React.useState(pick.level);
   return (
     <ScreenPage>
-      <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 26, fontWeight: 700, color: 'var(--ink)', textAlign: 'center', margin: 0 }}>혼자</h1>
+      <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 26, fontWeight: 700, color: 'var(--ink)', textAlign: 'center', margin: 0 }}>싱글플레이</h1>
       <SizeLevelPicker size={size} level={level} onSize={setSize} onLevel={setLevel} />
       <PrimaryButton onClick={() => onStart({ size, level })}>시작</PrimaryButton>
       <PrimaryButton variant="ghost" onClick={onBack}>뒤로</PrimaryButton>
